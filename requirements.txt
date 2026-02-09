@@ -1,0 +1,10 @@
+﻿fastapi
+uvicorn[standard]
+langchain
+langgraph
+langchain-openai
+langchain-google-vertexai
+langchain-community
+pydantic-settings
+oci
+google-cloud-aiplatform
